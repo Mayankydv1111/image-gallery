@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">A LITTLE VISUAL ESCAPE</p>
+    <h1>Vista <span>Gallery</span></h1>
+    <p class="intro">Discover beautiful moments, places and details.</p>
+  </header>
+
+  <main class="container">
+    <nav class="filters" aria-label="Gallery filters">
+      <button class="filter active" data-category="all">All</button>
+      <button class="filter" data-category="nature">Nature</button>
+      <button class="filter" data-category="architecture">Architecture</button>
+      <button class="filter" data-category="travel">Travel</button>
+    </nav>
+
+    <section class="gallery" id="gallery" aria-label="Image gallery">
+      <article class="gallery-card" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Mountain lake surrounded by trees">
+        <div class="card-info"><span>Nature</span><h2>Quiet Lake</h2></div>
+      </article>
+      <article class="gallery-card" data-category="architecture">
+        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Modern architectural building">
+        <div class="card-info"><span>Architecture</span><h2>Urban Lines</h2></div>
+      </article>
+      <article class="gallery-card" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Scenic travel landscape">
+        <div class="card-info"><span>Travel</span><h2>Open Road</h2></div>
+      </article>
+      <article class="gallery-card" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Sunlight through a forest">
+        <div class="card-info"><span>Nature</span><h2>Forest Light</h2></div>
+      </article>
+      <article class="gallery-card" data-category="travel">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Mountain peaks">
+        <div class="card-info"><span>Travel</span><h2>High Peaks</h2></div>
+      </article>
+      <article class="gallery-card" data-category="architecture">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="Minimal modern house">
+        <div class="card-info"><span>Architecture</span><h2>Minimal Home</h2></div>
+      </article>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="closeLightbox" aria-label="Close">×</button>
+    <button class="nav prev" id="prevImage" aria-label="Previous image">‹</button>
+    <img id="lightboxImage" src="" alt="">
+    <button class="nav next" id="nextImage" aria-label="Next image">›</button>
+    <p id="lightboxCaption"></p>
+  </div>
+  <footer>Made with HTML, CSS & JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
